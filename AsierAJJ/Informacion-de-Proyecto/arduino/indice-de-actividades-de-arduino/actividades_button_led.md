@@ -162,3 +162,11 @@ La primera vez que pulsamos el botón, el LED cambia de apagado a encendido. Si 
 ## Conclusión
 
 Con estas dos actividades hemos aprendido a utilizar un botón como entrada para controlar un LED. En la primera práctica, el LED depende de si mantenemos pulsado el botón. En la segunda, hemos conseguido que cada pulsación cambie el estado del LED y que este se mantenga encendido o apagado. También hemos utilizado una condición `if`, una función propia y una pequeña espera para reducir el efecto rebote del botón.
+
+
+
+
+
+
+<img width="3000" height="4000" alt="20261127_192529 (2)" src="https://github.com/user-attachments/assets/e92d7388-3cbf-49f6-aa81-a38f8e8dcdae" />
+<img width="3000" height="4000" alt="20261127_192712 (1)" src="https://github.com/user-attachments/assets/06fa5b24-3f59-4b71-827f-ab97435a49c8" />
