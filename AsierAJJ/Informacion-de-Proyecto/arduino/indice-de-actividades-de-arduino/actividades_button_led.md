@@ -1,4 +1,4 @@
-# Prácticas 2.1 y 2.2 – Button & LED
+# A2-led+button
 
 ## Introducción
 
