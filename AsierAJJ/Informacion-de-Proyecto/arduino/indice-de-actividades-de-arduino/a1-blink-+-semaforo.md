@@ -5,7 +5,7 @@
 ## Actividad 1 – Blink, LED y Semáforo
 
 **Ciclo Formativo:** Grado Medio en SMX\
-**Nombre del alumno:** \[Tu nombre]
+**Nombre del alumno:** Asier Gutierrez Jimenez
 
 ***
 
