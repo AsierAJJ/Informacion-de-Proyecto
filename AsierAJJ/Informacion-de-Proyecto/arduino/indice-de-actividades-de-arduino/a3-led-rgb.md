@@ -154,3 +154,14 @@ En lugar de saltar bruscamente de un color a otro, el LED RGB va variando suavem
 ## Conclusión
 
 Con estas dos actividades hemos aprendido a controlar un LED RGB utilizando señales PWM en la placa ESP32-S3. Hemos comprendido cómo funciona un componente de ánodo común y cómo combinar tres canales independientes (rojo, verde y azul) para generar tanto colores aleatorios como transiciones suaves de degradado.
+
+
+
+
+
+
+
+
+<img width="3000" height="4000" alt="20261211_191801" src="https://github.com/user-attachments/assets/910bdd24-0f69-4497-af94-28fe42fcc116" />
+<img width="3000" height="4000" alt="20261211_191659" src="https://github.com/user-attachments/assets/3ba28d77-2745-407d-ba6c-ddd271890aaa" />
+
