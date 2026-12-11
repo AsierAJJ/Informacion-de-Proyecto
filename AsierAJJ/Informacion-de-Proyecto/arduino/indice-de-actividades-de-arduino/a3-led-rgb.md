@@ -2,7 +2,11 @@
 
 ## Introducción
 
-En estas dos actividades vamos a utilizar un **LED RGB** conectado a la placa ESP32-S3 para generar distintos colores mediante programación. A diferencia de un LED normal de un solo color, un LED RGB integra en su interior tres diodos independientes (**rojo**, **verde** y **azul**) que permiten crear miles de combinaciones al mezclar su intensidad.
+En estas dos actividades vamos a utilizar un **LED RGB** conectado a la placa ESP32-S3 para generar distintos colores mediante programación. A diferencia de un LED normal de un solo color, un LED RGB integra en su interior<img width="640" height="480" alt="20261211_191805" src="https://github.com/user-attachments/assets/95578e13-2b84-498b-8745-627dd470bd27" />
+<img width="640" height="480" alt="20261211_191702" src="https://github.com/user-attachments/assets/b6fc695e-ab00-450f-8935-1121d4584b31" />
+
+
+ tres diodos independientes (**rojo**, **verde** y **azul**) que permiten crear miles de combinaciones al mezclar su intensidad.
 
 Para controlar el brillo de cada color utilizaremos señales **PWM (Modulación por Ancho de Pulso)** en tres pines de salida de la placa:
 
