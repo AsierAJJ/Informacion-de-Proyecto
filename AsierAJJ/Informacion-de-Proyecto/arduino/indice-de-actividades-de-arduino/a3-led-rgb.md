@@ -164,6 +164,10 @@ Con estas dos actividades hemos aprendido a controlar un LED RGB utilizando señ
 
 
 
+<div>
+  <figure><img src="../../.gitbook/assets/20261211_191702.gif" alt="Demostración 1"><figcaption></figcaption></figure>
+  <figure><img src="../../.gitbook/assets/20261211_191805.gif" alt="Demostración 2"><figcaption></figcaption></figure>
+</div>
 
 
 <img width="3000" height="4000" alt="20261211_191801" src="https://github.com/user-attachments/assets/910bdd24-0f69-4497-af94-28fe42fcc116" />
