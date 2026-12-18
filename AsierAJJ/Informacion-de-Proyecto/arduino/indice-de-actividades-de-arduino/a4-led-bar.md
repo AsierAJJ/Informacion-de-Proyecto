@@ -160,3 +160,9 @@ Al encender la placa se ilumina el primer LED de la barra. Cada vez que pulsamos
 ## Conclusión
 
 Con estas dos actividades hemos aprendido a gestionar múltiples salidas digitales mediante arrays y bucles `for`, además de integrar una entrada digital con resistencia pull-up interna para controlar el desplazamiento de la barra de LEDs manualmente.
+## Resultados
+
+![Montaje 1](../../.gitbook/assets/20261218_181710.jpg)
+
+![Montaje 2](../../.gitbook/assets/20261218_180721.jpg)
+
