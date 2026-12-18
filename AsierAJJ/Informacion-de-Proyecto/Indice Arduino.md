@@ -28,7 +28,7 @@ description: >-
 * [A1 – Blink + Semáforo](arduino/indice-de-actividades-de-arduino/a1-blink-+-semaforo.md)
 * [A2 – LED + Button](arduino/indice-de-actividades-de-arduino/a2-led-+-button.md)
 * [A3 – LED RGB](arduino/indice-de-actividades-de-arduino/a3-led-rgb.md)
-* [A4 – LED Bar](/broken/pages/83b5446c996ef585cd2246b4543aeb91086cc322)
+* [A4 – LED Bar](arduino/indice-de-actividades-de-arduino/a4-led-bar.md)
 * [A5 – Serial IO](/broken/pages/404324170698407a8d97592a7904f7502d3995cf)
 * [A6 – WiFi](/broken/pages/481b446666f9636df9ac378dadeb27f77d4a151d)
 
